@@ -7,7 +7,7 @@ Verified on this workspace with Python 3.12.14. Exact installed Python dependenc
 - [GitHub Actions run](https://github.com/cyash24f3/forecastlab/actions/runs/36344759092) passed: 36 automated tests and Docker image build.
 - [Live application](https://yash-forecastlab.onrender.com) deployed on Render Free; health endpoint and primary interactive workflow verified.
 - Public mutation restrictions were checked; full editing/admin features remain available when running the repository privately.
-- Free demo instances can sleep and reset their temporary data. This is a portfolio deployment, not a production availability claim.
+- Free demo instances can sleep and reset their temporary data. Availability is not guaranteed.
 - PostgreSQL integration passed in the GitHub Actions service container.
 
 ## Completed locally
